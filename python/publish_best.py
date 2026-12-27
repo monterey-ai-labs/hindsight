@@ -24,7 +24,7 @@ nasdaq.update(
 market.update(
     name="Triple market", vs="US stock market", rule="Triple the stock market, but only while it’s rising, for 97 years",
     now=r["state"],
-    check=["The catch:", "nobody really earned this. Funds like it only started in 2008, so the early years are worked out, and it fell 92% in the Depression."],
+    check=["The catch:", "nobody really earned this. Funds like it only started in 2008, so the early years are worked out, and it fell more than 90% in the Depression."],
     how=["The same rule as Double Nasdaq, on the whole US market since 1929. It beat the market from 1929 to 1959, from 1960 to 1989, and since 1990.",
          "The early years are worked out from daily returns, after interest on the borrowed money, a 0.95% yearly fee and 0.3% per trade. Since 2009 the same rule on a real fund, UPRO, made 20.9% a year against 14.8% for the S&P 500."])
 json.dump({"live": True, "title": "Three simple rules that left the S&P 500 far behind", "ideas": r["ideas"],

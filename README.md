@@ -2,11 +2,11 @@
 
 Own the five biggest US companies still run by their founder, and $10,000 in 2010 became $318,000, against $93,000 in the S&P 500. Two more rules own a doubled or tripled fund, but only while stocks are rising. Drag the handles to pick when you bought and sold, and see what each one holds today.
 
-| Rule | Tested since | A year | The market | Worst fall |
+| Rule | Tested since | A year | The market | Worst fall, at month ends |
 |---|---|---|---|---|
 | Founder five | 2010 | 22.8% | 14.2% | −58% |
-| Double Nasdaq | 2006 | 18.6% | 11.1% | −49% |
-| Triple market | 1929, worked out from daily returns | 16.7% | 9.7% | −92% |
+| Double Nasdaq | 2006 | 18.6% | 11.1% | −45% |
+| Triple market | 1929, worked out from daily returns | 16.7% | 9.7% | −91% |
 
 All include dividends and trading costs, and leave out taxes. They fall harder than the S&P 500 at times. Without Nvidia, Tesla and Amazon, Founder five made 14.9%, barely ahead. I tried thousands of rules to get here, so some of this could be luck. This is research, not investment advice.
 
