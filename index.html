@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Hindsight</title>
-  <meta name="description" content="Twenty reasons a stock might beat the S&P 500, written down first and tested second.">
+  <title>Stock ideas against the S&P 500</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23257de0'/><path d='M7 21l6-6 4 4 8-10' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,16 +11,16 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1 id="title"></h1>
-    <p id="lead"></p>
-  </header>
   <main>
-    <div id="picks" role="tablist" aria-label="Ideas"></div>
-    <section id="idea"></section>
-    <section id="all"></section>
-    <section id="how"></section>
+    <div id="ideas" role="tablist" aria-label="Ideas"></div>
+    <h1 id="rule"></h1>
+    <div id="money" aria-live="polite"></div>
+    <div id="chart"></div>
+    <dl id="facts"></dl>
+    <p id="now"></p>
+    <p id="check"></p>
+    <details><summary>How it was tested</summary><div id="how"></div></details>
   </main>
-  <script type="module" src="app.js"></script>
+  <script type="module" src="graph.js"></script>
 </body>
 </html>

@@ -39,7 +39,9 @@ It borrows Bloomberg's shape, `get(...) for(...) with(...)`, but a bare conditio
 - **It compares like with like.** Small companies move differently from giants, so the test is against others of the same size.
 - **It counts your tries.** Each one goes in `tries.jsonl`. The best of 20 useless ideas scores about 1.9 by luck, so the bar rises as you go.
 
-`ideas.py` holds twenty ideas and the rules for passing, both written before any were run. `judge.py` marks them, `report.py` compares them with the S&P 500.
+`ideas.py` holds twenty ideas and the rules for passing, both written before any were run. `judge.py` marks them, and `marks.json` has the results.
+
+`best.py` works out the three rules on the front page, and `publish_best.py` writes them to `../data.json`.
 
 ## Why build this when Bloomberg exists
 
